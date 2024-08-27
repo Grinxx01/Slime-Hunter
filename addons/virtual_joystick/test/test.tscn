@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://bq2sqb1u1l5ve"]
+
+[ext_resource type="PackedScene" uid="uid://dmr0fcamx7t56" path="res://Joystick/addons/virtual_joystick/virtual_joystick_scene.tscn" id="1_4k4lh"]
+[ext_resource type="Texture2D" uid="uid://cnd7hsxongu0" path="res://Img/Player.png" id="2_5d5uh"]
+[ext_resource type="Script" path="res://Joystick/addons/virtual_joystick/test/Player.gd" id="3_wrykp"]
+
+[node name="Test" type="Node2D"]
+
+[node name="UI" type="CanvasLayer" parent="."]
+
+[node name="Virtual joystick left" parent="UI" instance=ExtResource("1_4k4lh")]
+
+[node name="Player" type="Sprite2D" parent="."]
+position = Vector2(573, 304)
+scale = Vector2(0.505061, 0.533168)
+texture = ExtResource("2_5d5uh")
+flip_h = true
+script = ExtResource("3_wrykp")
